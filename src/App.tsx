@@ -31,6 +31,9 @@ function App() {
       a: { [ERRORS_KEY]: ["Sample error on field a"] },
       b: { [ERRORS_KEY]: ["Sample error on field b"] },
     };
+    // Notice: Somehow, the firs time extraErrors is set, the extraErrors is not displayed.
+    //         However, if we set extraErrors again, the extraErrors is displayed.  
+    //         This is probably a bug in @rjsf/core.
     setExtraErrors(sampleErrors);
   }, []);
 
