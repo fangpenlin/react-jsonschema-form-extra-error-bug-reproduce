@@ -43,6 +43,7 @@ function App() {
       </p>
       <Form
         schema={schema}
+        // Somehow the formData is needed to reproduce the bug
         formData={formData}
         onChange={({ formData: next }) => setFormData(next ?? {})}
         extraErrors={extraErrors}
