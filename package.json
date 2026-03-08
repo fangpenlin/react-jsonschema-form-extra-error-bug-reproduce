@@ -10,9 +10,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@rjsf/core": "^6.0.0",
-    "@rjsf/validator-ajv8": "^6.0.0",
-    "@rjsf/utils": "^6.0.0",
+    "@rjsf/core": "^6.4.1",
+    "@rjsf/daisyui": "^6.4.1",
+    "@rjsf/validator-ajv8": "^6.4.1",
+    "@rjsf/utils": "^6.4.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
